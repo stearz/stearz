@@ -19,9 +19,11 @@ that solve annoyingly specific problems.
 ## Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [AI won’t make us faster. It just moved the finish line.](https://medium.com/@stearz/ai-wont-make-us-faster-it-just-moved-the-finish-line-6ce9ceb568f4?source=rss-95df8f367297------2)
 - [Attention Engineering: What using AI agents has taught me](https://medium.com/@stearz/attention-engineering-ab937bca330a?source=rss-95df8f367297------2)
 - [Your users are not your performance testing team](https://medium.com/@stearz/do-you-too-let-your-customers-test-your-apps-performance-463465f03d2b?source=rss-95df8f367297------2)
 - [The boring truth about AI in software engineering](https://medium.com/@stearz/yet-another-lurid-but-boring-article-about-ai-55f0a47b2a83?source=rss-95df8f367297------2)
+- [Is your Internal Developer Platform &lpar;IDP&rpar; an asset or a liability?](https://medium.com/@stearz/is-your-internal-developer-platform-idp-an-asset-or-a-liability-194ceceb4d5e?source=rss-95df8f367297------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## Projects & Contributions
@@ -80,13 +82,6 @@ that solve annoyingly specific problems.
       <td colspan="5"><h3>Upcoming events</h3></td>
     </tr>
     <tr>
-      <td>2026</td>
-      <td><a href="https://urlendar.stearz.net/v1/event?title=EuregJUG+%E2%80%93+Kubernetes+Workloads+under+Load&amp;start=2026-11-03T18%3A30%3A00%2B01%3A00&amp;end=2026-11-03T22%3A30%3A00%2B01%3A00&amp;location=INFORM+GmbH%2C+Pascalstra%C3%9Fe+51%2C+52076+Aachen&amp;url=https%3A%2F%2Feuregjug.dev&amp;description=EuregJUG+is+the+Java+User+Group+for+Aachen+and+the+Euregio+Maas-Rhine+region%2C+bringing+developers+together+for+talks%2C+workshops%2C+and+networking.+Talk%3A+Kubernetes+Workloads+under+Load.+Starts+at+18%3A30+CET.+Calendar+end+time+is+provisional%3B+the+actual+event+end+time+has+not+been+confirmed." title="Add to calendar with URLendar">Nov 3, 18:30</a></td>
-      <td><a href="https://euregjug.dev">EuregJUG</a></td>
-      <td>Aachen</td>
-      <td><a href="https://github.com/stearz/slides/blob/main/2026%20-%20EuregJUG%20-%20Kubernetes%20Workloads%20under%20Load.pdf">Kubernetes Workloads under Load</a></td>
-    </tr>
-    <tr>
       <td colspan="5">&nbsp;</td>
     </tr>
     <tr>
@@ -98,6 +93,13 @@ that solve annoyingly specific problems.
       <td><a href="https://www.ittage.informatik-aktuell.de/programm">IT Tage</a></td>
       <td>Frankfurt</td>
       <td><a href="https://github.com/stearz/slides/blob/main/2026%20-%20IT-Tage%20-%20Fehler%20managen%20-%20Der%20Weg%20zur%20evolution%C3%A4ren%20IT%20-%20GERMAN.pdf">Fehler managen – Der Weg zur evolutionären IT</a></td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>Nov 3</td>
+      <td><a href="https://euregjug.dev">EuregJUG</a></td>
+      <td>Aachen</td>
+      <td><a href="https://github.com/stearz/slides/blob/main/2026%20-%20EuregJUG%20-%20Kubernetes%20Workloads%20under%20Load.pdf">Kubernetes Workloads under Load</a></td>
     </tr>
     <tr>
       <td>2026</td>
