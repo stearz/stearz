@@ -34,8 +34,8 @@ that solve annoyingly specific problems.
       <td colspan="2"><h3>Projects</h3></td>
     </tr>
     <tr>
-      <td><strong><a href="https://github.com/thawts/thawts">thawts</a></strong></td>
-      <td>Thought-noting app; because your brain deserves a better filing system</td>
+      <td><strong><a href="https://github.com/stearz/oops-grep">oops-grep</a></strong></td>
+      <td>Offline CLI that scans common local locations for potential credentials and masks findings.</td>
     </tr>
     <tr>
       <td><strong><a href="https://github.com/stearz/slides">slides</a></strong></td>
