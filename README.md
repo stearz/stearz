@@ -87,17 +87,17 @@ that solve annoyingly specific problems.
       <td><a href="https://github.com/stearz/slides/blob/main/2026%20-%20EuregJUG%20-%20Kubernetes%20Workloads%20under%20Load.pdf">Kubernetes Workloads under Load</a></td>
     </tr>
     <tr>
-      <td>2026</td>
-      <td><a href="https://urlendar.stearz.net/v1/event?title=Fehler+managen+%E2%80%93+Der+Weg+zur+evolution%C3%A4ren+IT&amp;start=2026-12-10T09%3A00%3A00%2B01%3A00&amp;end=2026-12-10T09%3A45%3A00%2B01%3A00&amp;location=Kap+Europa%2C+Frankfurt+am+Main&amp;url=https%3A%2F%2Fittage.informatik-aktuell.de%2Fprogramm%2F2026%2Ffehler-managen-der-weg-zur-evolutionaeren-it.html" title="Add to calendar with URLendar">Dec 10, 09:00–09:45</a></td>
-      <td><a href="https://www.ittage.informatik-aktuell.de/programm">IT Tage</a></td>
-      <td>Frankfurt</td>
-      <td>Fehler managen – Der Weg zur evolutionären IT</td>
-    </tr>
-    <tr>
       <td colspan="5">&nbsp;</td>
     </tr>
     <tr>
       <td colspan="5"><h3>Past events</h3></td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>Dec 10</td>
+      <td><a href="https://www.ittage.informatik-aktuell.de/programm">IT Tage</a></td>
+      <td>Frankfurt</td>
+      <td><a href="https://github.com/stearz/slides/blob/main/2026%20-%20IT-Tage%20-%20Fehler%20managen%20-%20Der%20Weg%20zur%20evolution%C3%A4ren%20IT%20-%20GERMAN.pdf">Fehler managen – Der Weg zur evolutionären IT</a></td>
     </tr>
     <tr>
       <td>2026</td>
